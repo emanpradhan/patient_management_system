@@ -1,0 +1,522 @@
+[
+    {
+        "patient_id": "PT-001",
+        "name": "Aarav Verma",
+        "age": 35,
+        "city": "Kolkata",
+        "gender": "Man",
+        "sex": "Female",
+        "height_cm": 158.3,
+        "weight_kg": 53.4,
+        "bmi": 21.3,
+        "blood_group": "A+",
+        "allergies": [],
+        "medical_conditions": [],
+        "current_medications": [
+            "Antihistamine as needed"
+        ],
+        "blood_pressure_mmHg": "111/86",
+        "pulse_bpm": 92,
+        "temperature_celsius": 36.3,
+        "smoking_status": "Never",
+        "appointment_date": "2027-09-20"
+    },
+    {
+        "patient_id": "PT-002",
+        "name": "Aditi Sharma",
+        "age": 59,
+        "city": "Bhubaneswar",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 177.5,
+        "weight_kg": 70.2,
+        "bmi": 22.3,
+        "blood_group": "B+",
+        "allergies": [
+            "Penicillin"
+        ],
+        "medical_conditions": [
+            "Type 2 diabetes"
+        ],
+        "current_medications": [
+            "Prescribed inhaler"
+        ],
+        "blood_pressure_mmHg": "133/83",
+        "pulse_bpm": 75,
+        "temperature_celsius": 37.2,
+        "smoking_status": "Never",
+        "appointment_date": "2027-04-25"
+    },
+    {
+        "patient_id": "PT-003",
+        "name": "Rohan Malik",
+        "age": 24,
+        "city": "Cuttack",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 163.1,
+        "weight_kg": 65.6,
+        "bmi": 24.7,
+        "blood_group": "A-",
+        "allergies": [
+            "Penicillin"
+        ],
+        "medical_conditions": [],
+        "current_medications": [
+            "Prescribed inhaler"
+        ],
+        "blood_pressure_mmHg": "121/90",
+        "pulse_bpm": 60,
+        "temperature_celsius": 37.1,
+        "smoking_status": "Current",
+        "appointment_date": "2027-10-28"
+    },
+    {
+        "patient_id": "PT-004",
+        "name": "Priya Jena",
+        "age": 22,
+        "city": "Delhi",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 149.9,
+        "weight_kg": 58.7,
+        "bmi": 26.1,
+        "blood_group": "AB+",
+        "allergies": [
+            "Shellfish"
+        ],
+        "medical_conditions": [
+            "Anemia"
+        ],
+        "current_medications": [
+            "Prescribed blood pressure medication"
+        ],
+        "blood_pressure_mmHg": "123/67",
+        "pulse_bpm": 72,
+        "temperature_celsius": 37.2,
+        "smoking_status": "Never",
+        "appointment_date": "2027-06-12"
+    },
+    {
+        "patient_id": "PT-005",
+        "name": "Arjun Gupta",
+        "age": 77,
+        "city": "Mumbai",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 176.7,
+        "weight_kg": 49.3,
+        "bmi": 15.8,
+        "blood_group": "O-",
+        "allergies": [
+            "Penicillin"
+        ],
+        "medical_conditions": [
+            "Hypertension"
+        ],
+        "current_medications": [
+            "Antihistamine as needed"
+        ],
+        "blood_pressure_mmHg": "145/70",
+        "pulse_bpm": 92,
+        "temperature_celsius": 37.1,
+        "smoking_status": "Current",
+        "appointment_date": "2027-06-27"
+    },
+    {
+        "patient_id": "PT-006",
+        "name": "Ananya Chatterjee",
+        "age": 70,
+        "city": "Pune",
+        "gender": "Man",
+        "sex": "Female",
+        "height_cm": 149.3,
+        "weight_kg": 63.9,
+        "bmi": 28.7,
+        "blood_group": "AB-",
+        "allergies": [
+            "Pollen"
+        ],
+        "medical_conditions": [
+            "Anemia"
+        ],
+        "current_medications": [
+            "Prescribed diabetes medication"
+        ],
+        "blood_pressure_mmHg": "122/67",
+        "pulse_bpm": 71,
+        "temperature_celsius": 37.3,
+        "smoking_status": "Former",
+        "appointment_date": "2027-11-15"
+    },
+    {
+        "patient_id": "PT-007",
+        "name": "Rahul Nair",
+        "age": 65,
+        "city": "Hyderabad",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 171.6,
+        "weight_kg": 60.8,
+        "bmi": 20.6,
+        "blood_group": "B+",
+        "allergies": [
+            "Lactose intolerance"
+        ],
+        "medical_conditions": [
+            "Seasonal allergies"
+        ],
+        "current_medications": [],
+        "blood_pressure_mmHg": "142/78",
+        "pulse_bpm": 95,
+        "temperature_celsius": 36.7,
+        "smoking_status": "Never",
+        "appointment_date": "2027-02-05"
+    },
+    {
+        "patient_id": "PT-008",
+        "name": "Sneha Malik",
+        "age": 45,
+        "city": "Bengaluru",
+        "gender": "Man",
+        "sex": "Male",
+        "height_cm": 173.0,
+        "weight_kg": 68.1,
+        "bmi": 22.8,
+        "blood_group": "A+",
+        "allergies": [],
+        "medical_conditions": [
+            "Anemia"
+        ],
+        "current_medications": [
+            "Prescribed inhaler"
+        ],
+        "blood_pressure_mmHg": "143/79",
+        "pulse_bpm": 91,
+        "temperature_celsius": 36.5,
+        "smoking_status": "Current",
+        "appointment_date": "2027-06-04"
+    },
+    {
+        "patient_id": "PT-009",
+        "name": "Vikram Singh",
+        "age": 18,
+        "city": "Chennai",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 188.1,
+        "weight_kg": 97.6,
+        "bmi": 27.6,
+        "blood_group": "AB+",
+        "allergies": [
+            "Lactose intolerance"
+        ],
+        "medical_conditions": [
+            "High cholesterol"
+        ],
+        "current_medications": [
+            "Antihistamine as needed"
+        ],
+        "blood_pressure_mmHg": "121/81",
+        "pulse_bpm": 69,
+        "temperature_celsius": 36.8,
+        "smoking_status": "Never",
+        "appointment_date": "2027-06-25"
+    },
+    {
+        "patient_id": "PT-010",
+        "name": "Kavya Sahu",
+        "age": 77,
+        "city": "Jaipur",
+        "gender": "Woman",
+        "sex": "Male",
+        "height_cm": 170.3,
+        "weight_kg": 45.0,
+        "bmi": 15.5,
+        "blood_group": "AB+",
+        "allergies": [
+            "Pollen"
+        ],
+        "medical_conditions": [],
+        "current_medications": [
+            "Antihistamine as needed"
+        ],
+        "blood_pressure_mmHg": "125/80",
+        "pulse_bpm": 59,
+        "temperature_celsius": 36.3,
+        "smoking_status": "Current",
+        "appointment_date": "2027-02-03"
+    },
+    {
+        "patient_id": "PT-011",
+        "name": "Aditya Panda",
+        "age": 66,
+        "city": "Lucknow",
+        "gender": "Man",
+        "sex": "Male",
+        "height_cm": 170.4,
+        "weight_kg": 52.5,
+        "bmi": 18.1,
+        "blood_group": "O+",
+        "allergies": [
+            "Pollen"
+        ],
+        "medical_conditions": [
+            "Hypothyroidism"
+        ],
+        "current_medications": [
+            "Antihistamine as needed"
+        ],
+        "blood_pressure_mmHg": "135/95",
+        "pulse_bpm": 93,
+        "temperature_celsius": 36.4,
+        "smoking_status": "Current",
+        "appointment_date": "2027-05-13"
+    },
+    {
+        "patient_id": "PT-012",
+        "name": "Isha Chatterjee",
+        "age": 46,
+        "city": "Patna",
+        "gender": "Non-binary",
+        "sex": "Male",
+        "height_cm": 185.8,
+        "weight_kg": 72.1,
+        "bmi": 20.9,
+        "blood_group": "B-",
+        "allergies": [
+            "Pollen",
+            "Dust mites"
+        ],
+        "medical_conditions": [
+            "Asthma"
+        ],
+        "current_medications": [],
+        "blood_pressure_mmHg": "120/72",
+        "pulse_bpm": 62,
+        "temperature_celsius": 36.6,
+        "smoking_status": "Never",
+        "appointment_date": "2027-12-21"
+    },
+    {
+        "patient_id": "PT-013",
+        "name": "Karan Malik",
+        "age": 20,
+        "city": "Ranchi",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 184.1,
+        "weight_kg": 49.3,
+        "bmi": 14.5,
+        "blood_group": "B+",
+        "allergies": [
+            "Pollen",
+            "Dust mites"
+        ],
+        "medical_conditions": [
+            "High cholesterol"
+        ],
+        "current_medications": [
+            "Prescribed diabetes medication"
+        ],
+        "blood_pressure_mmHg": "120/73",
+        "pulse_bpm": 100,
+        "temperature_celsius": 36.8,
+        "smoking_status": "Never",
+        "appointment_date": "2027-08-26"
+    },
+    {
+        "patient_id": "PT-014",
+        "name": "Meera Singh",
+        "age": 60,
+        "city": "Durgapur",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 166.1,
+        "weight_kg": 70.4,
+        "bmi": 25.5,
+        "blood_group": "A+",
+        "allergies": [
+            "Penicillin"
+        ],
+        "medical_conditions": [
+            "Acid reflux"
+        ],
+        "current_medications": [
+            "Prescribed blood pressure medication"
+        ],
+        "blood_pressure_mmHg": "134/92",
+        "pulse_bpm": 61,
+        "temperature_celsius": 37.0,
+        "smoking_status": "Never",
+        "appointment_date": "2027-04-07"
+    },
+    {
+        "patient_id": "PT-015",
+        "name": "Sahil Malik",
+        "age": 45,
+        "city": "Sambalpur",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 155.7,
+        "weight_kg": 72.8,
+        "bmi": 30.0,
+        "blood_group": "A+",
+        "allergies": [],
+        "medical_conditions": [
+            "Asthma"
+        ],
+        "current_medications": [
+            "Vitamin D supplement"
+        ],
+        "blood_pressure_mmHg": "109/79",
+        "pulse_bpm": 93,
+        "temperature_celsius": 36.3,
+        "smoking_status": "Former",
+        "appointment_date": "2027-08-16"
+    },
+    {
+        "patient_id": "PT-016",
+        "name": "Pooja Malik",
+        "age": 21,
+        "city": "Visakhapatnam",
+        "gender": "Woman",
+        "sex": "Female",
+        "height_cm": 154.9,
+        "weight_kg": 45.1,
+        "bmi": 18.8,
+        "blood_group": "O-",
+        "allergies": [],
+        "medical_conditions": [
+            "Asthma"
+        ],
+        "current_medications": [
+            "Prescribed inhaler"
+        ],
+        "blood_pressure_mmHg": "129/73",
+        "pulse_bpm": 87,
+        "temperature_celsius": 36.5,
+        "smoking_status": "Never",
+        "appointment_date": "2027-01-19"
+    },
+    {
+        "patient_id": "PT-017",
+        "name": "Dev Panda",
+        "age": 38,
+        "city": "Indore",
+        "gender": "Man",
+        "sex": "Female",
+        "height_cm": 150.4,
+        "weight_kg": 80.1,
+        "bmi": 35.4,
+        "blood_group": "A-",
+        "allergies": [],
+        "medical_conditions": [],
+        "current_medications": [],
+        "blood_pressure_mmHg": "137/94",
+        "pulse_bpm": 91,
+        "temperature_celsius": 36.4,
+        "smoking_status": "Current",
+        "appointment_date": "2027-04-13"
+    },
+    {
+        "patient_id": "PT-018",
+        "name": "Riya Panda",
+        "age": 33,
+        "city": "Ahmedabad",
+        "gender": "Woman",
+        "sex": "Male",
+        "height_cm": 172.3,
+        "weight_kg": 47.4,
+        "bmi": 16.0,
+        "blood_group": "AB-",
+        "allergies": [
+            "Dust mites"
+        ],
+        "medical_conditions": [
+            "Asthma"
+        ],
+        "current_medications": [
+            "Prescribed blood pressure medication"
+        ],
+        "blood_pressure_mmHg": "110/78",
+        "pulse_bpm": 100,
+        "temperature_celsius": 36.9,
+        "smoking_status": "Never",
+        "appointment_date": "2027-05-13"
+    },
+    {
+        "patient_id": "PT-019",
+        "name": "Nikhil Chatterjee",
+        "age": 47,
+        "city": "Bhopal",
+        "gender": "Woman",
+        "sex": "Male",
+        "height_cm": 161.3,
+        "weight_kg": 90.1,
+        "bmi": 34.6,
+        "blood_group": "A-",
+        "allergies": [],
+        "medical_conditions": [
+            "Hypothyroidism"
+        ],
+        "current_medications": [
+            "Antihistamine as needed"
+        ],
+        "blood_pressure_mmHg": "109/65",
+        "pulse_bpm": 87,
+        "temperature_celsius": 36.9,
+        "smoking_status": "Current",
+        "appointment_date": "2027-05-05"
+    },
+    {
+        "patient_id": "PT-020",
+        "name": "Tanya Iyer",
+        "age": 74,
+        "city": "Guwahati",
+        "gender": "Man",
+        "sex": "Male",
+        "height_cm": 158.3,
+        "weight_kg": 62.1,
+        "bmi": 24.8,
+        "blood_group": "A+",
+        "allergies": [
+            "Lactose intolerance"
+        ],
+        "medical_conditions": [
+            "Hypertension"
+        ],
+        "current_medications": [],
+        "blood_pressure_mmHg": "133/91",
+        "pulse_bpm": 92,
+        "temperature_celsius": 37.0,
+        "smoking_status": "Never",
+        "appointment_date": "2027-05-04"
+    },
+    {
+        "patient_id": "PT-021",
+        "name": "Nitish Kumar",
+        "age": 30,
+        "city": "Gurgaon",
+        "gender": "Male",
+        "sex": "Male",
+        "height_cm": 1.72,
+        "weight_kg": 71.0,
+        "blood_group": "A+",
+        "bmi": 24.0,
+        "verdict": "Normal"
+    },
+    {
+        "patient_id": "PT-022",
+        "name": "string",
+        "age": 1,
+        "city": "string",
+        "gender": "Male",
+        "sex": "Male",
+        "height_cm": 1.0,
+        "weight_kg": 1.0,
+        "blood_group": "A+",
+        "bmi": 10000.0,
+        "verdict": "Obesity range"
+    }
+]

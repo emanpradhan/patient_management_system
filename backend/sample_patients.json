@@ -510,13 +510,26 @@
         "patient_id": "PT-022",
         "name": "Eman Pradhan",
         "age": 20,
-        "city": "Kultikri",
+        "city": "Medinipur",
         "gender": "Male",
         "sex": "Male",
         "height_cm": 170.0,
-        "weight_kg": 49.0,
+        "weight_kg": 60.0,
         "blood_group": "B-",
-        "bmi": 16.96,
-        "verdict": "Underweight"
+        "bmi": 20.76,
+        "verdict": "Normal"
+    },
+    {
+        "patient_id": "PT-023",
+        "name": "Amrita Ganguly",
+        "age": 20,
+        "city": "Khirpai",
+        "gender": "Female",
+        "sex": "Female",
+        "height_cm": 150.0,
+        "weight_kg": 50.0,
+        "blood_group": "O+",
+        "bmi": 22.22,
+        "verdict": "Normal"
     }
 ]

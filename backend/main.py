@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException, Query, Path as FastAPIPath 
+from fastapi.middleware.cors import CORSMiddleware
 import json
 from pathlib import Path
 from pydantic import BaseModel, Field, computed_field
@@ -70,6 +71,14 @@ class PatientUpdate(BaseModel):
 
 app = FastAPI(title="Patient Management System API")
 
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 DATA_FILE = Path(__file__).parent / "sample_patients.json"
 

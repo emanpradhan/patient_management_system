@@ -495,28 +495,28 @@
     },
     {
         "patient_id": "PT-021",
-        "name": "Nitish Kumar",
-        "age": 30,
-        "city": "Gurgaon",
+        "name": "Subhankar Kuila",
+        "age": 20,
+        "city": "Kultikri",
         "gender": "Male",
         "sex": "Male",
-        "height_cm": 1.72,
-        "weight_kg": 71.0,
+        "height_cm": 160.0,
+        "weight_kg": 70.0,
         "blood_group": "A+",
-        "bmi": 24.0,
-        "verdict": "Normal"
+        "bmi": 27.34,
+        "verdict": "Overweight"
     },
     {
         "patient_id": "PT-022",
-        "name": "string",
-        "age": 1,
-        "city": "string",
+        "name": "Eman Pradhan",
+        "age": 20,
+        "city": "Kultikri",
         "gender": "Male",
         "sex": "Male",
-        "height_cm": 1.0,
-        "weight_kg": 1.0,
-        "blood_group": "A+",
-        "bmi": 10000.0,
-        "verdict": "Obesity range"
+        "height_cm": 170.0,
+        "weight_kg": 49.0,
+        "blood_group": "B-",
+        "bmi": 16.96,
+        "verdict": "Underweight"
     }
 ]

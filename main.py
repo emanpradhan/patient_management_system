@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException, Query, Path as FastAPIPath
 import json
 from pathlib import Path
 from pydantic import BaseModel, Field, computed_field
-from typing import Annotated, Literal
+from typing import Annotated, Literal, Optional
 
 
 # Pydantic Model for creating a patient
@@ -40,6 +40,33 @@ class PatientCreate(BaseModel):
       else:
         return "Obesity range"
 
+class PatientUpdate(BaseModel):
+      name: Annotated[
+        Optional[str],
+        Field(default=None, max_length=50, description="Name of the patient")
+    ]
+      age: Annotated[
+        Optional[int],
+        Field(default=None, gt=0, lt=120, description="Age of the patient")
+    ]
+      city: Annotated[
+        Optional[str],
+        Field(default=None, description="City of the patient")
+    ]
+      gender: Optional[Literal["Male", "Female", "Intersex", "Unknown"]] = None
+
+      sex: Optional[Literal["Male", "Female", "Intersex", "Unknown"]] = None
+      height_cm: Annotated[
+        Optional[float],
+        Field(default=None, gt=0, le=300, description="Height in centimeters")
+    ]
+      weight_kg: Annotated[
+        Optional[float],
+        Field(default=None, gt=0, description="Weight in kilograms")
+    ]
+      blood_group: Optional[
+        Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"]
+    ] = None
 
 app = FastAPI(title="Patient Management System API")
 
@@ -138,3 +165,74 @@ def create_patient(patient: PatientCreate):
     "message": "Patient created successfully",
     "patient": patient_data
 }
+
+
+# UPDATE PATIENT
+@app.put("/edit/{patient_id}")
+def update_patient(
+    patient_id: str,
+    patient_update: PatientUpdate
+):
+    data = load_data()
+
+    # Find the patient by ID
+    existing_patient_info = None
+
+    for existing_patient in data:
+        if existing_patient["patient_id"] == patient_id:
+            existing_patient_info = existing_patient
+            break
+
+    if existing_patient_info is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Patient is not in data"
+        )
+
+    # Get only the fields supplied in the request
+    updated_patient_info = patient_update.model_dump(
+        exclude_unset=True
+    )
+
+    # Merge the updates with existing data
+    existing_patient_info.update(updated_patient_info)
+
+    # Validate the updated record and recalculate computed fields
+    patient_pydantic_object = PatientCreate(
+        **existing_patient_info
+    )
+
+    updated_patient_info = patient_pydantic_object.model_dump()
+
+    # Replace the old record with the updated record
+    for index, patient in enumerate(data):
+        if patient["patient_id"] == patient_id:
+            data[index] = updated_patient_info
+            break
+
+    # Save updated records
+    save_data(data)
+
+    return {
+        "message": "Patient updated successfully",
+        "patient": updated_patient_info
+    }
+# DELETE PATIENT 
+@app.delete('/delete/{patient_id}')
+def delete_patient(patient_id: str):
+
+  #  load Data 
+  data = load_data()
+
+  for index, existing_patient in enumerate(data):
+     if existing_patient['patient_id'] == patient_id:
+
+       deleted_patient =  data.pop(index)
+
+       save_data(data)
+       return {
+           'message': "Patient deleted successfully",
+           "patient" : deleted_patient
+        }
+
+  raise HTTPException(status_code=404, detail="Patient not found")
